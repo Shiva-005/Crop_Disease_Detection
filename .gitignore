@@ -1,0 +1,47 @@
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+dist/
+build/
+coverage/
+
+# =========================
+# Backend uploads
+# =========================
+uploads/
+
+# =========================
+# Python / ML
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# =========================
+# ML Models (DO NOT PUSH)
+# =========================
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# OS / Editor
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
